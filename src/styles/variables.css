@@ -1,0 +1,54 @@
+:root {
+  /* Colors */
+  --color-bg: #0a0a0a;
+  --color-bg-secondary: #111111;
+  --color-text: #ffffff;
+  --color-text-muted: #888888;
+  
+  --color-primary: #2ecc71; /* Money Green */
+  --color-accent: #9b59b6; /* Rare/Epic Purple */
+  --color-danger: #e74c3c; /* Alert Red */
+  --color-warning: #f1c40f; /* Gold/Star */
+  
+  --color-border: #333333;
+  --color-glass: rgba(255, 255, 255, 0.05);
+
+  /* Fonts */
+  --font-heading: 'Impact', 'Oswald', sans-serif;
+  --font-body: 'Segoe UI', 'Roboto', sans-serif;
+
+  /* Spacing */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+
+  /* Effects */
+  --shadow-hard: 4px 4px 0px #000000;
+  --scanline-color: rgba(0, 0, 0, 0.5);
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-bg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-primary);
+}
